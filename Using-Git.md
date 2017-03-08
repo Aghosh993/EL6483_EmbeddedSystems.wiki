@@ -35,3 +35,7 @@ Once you're in the EL6483_EmbeddedSystems directory, type:
     git pull
 
 Assuming you haven't made any local changes yourself to any of the files that came from the repository, git should now update your copy of the repository to the latest working copy, complete with any updates I have uploaded. Please note: NONE of your LOCAL work (i.e. any folders you made by running the mkproject.sh scripts) will be changed, as all of those files are UNTRACKED and therefore invisible to Git!!
+
+## Sources
+
+[Git manual](https://git-scm.com/docs)
