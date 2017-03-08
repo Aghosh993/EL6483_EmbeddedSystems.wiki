@@ -4,6 +4,8 @@
 
 Git is a version control system, which means that is is used to maintain a complete history of a project so that at any time, one can "roll back" or restore their code to a specific version. Though one can maintain a local git repository, it is a lot more useful to keep the repository online so that it can serve as a backup and also be used by multiple members on a team to collaborate. This is the reason all of our course codebase is hosted on GitHub, in order to make it easier to have everyone have access to the same codebase.
 
+While it might seem a little frustrating to learn Git usage in the context of this course, version control is used in some form in almost any industry or academic work where software development or configuration management is a major component. It is an extremely good idea to have a basic understanding of Git in order to be ready for any team effort.
+
 ## Quick intro to usage
 
 NOTE: The instructions below are for Linux and Mac OS X. A Windows guide will be posted shortly.
