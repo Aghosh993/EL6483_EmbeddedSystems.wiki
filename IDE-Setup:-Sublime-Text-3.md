@@ -36,8 +36,12 @@ Download one of the following based on your architecture:
 
 [64-bit](http://releases.llvm.org/3.9.1/LLVM-3.9.1-win64.exe)
 
-Install the downloaded package by running the installer EXE file.
+Install the downloaded package by running the installer EXE file. Make sure to select "Add LLVM to the System Path" when prompted, as in the image below:
+
+![LLVM PATH Prompt](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/llvm_inst.PNG)
 
 ## Installing the Clang plugin to enable auto-completion
 
-Restart Sublime Text, and press CTRL+Shift+P keys to bring up the command editor. Type "Install" and you should see an entry that says "Package Control: Install Package". Select it with the arrow keys, and press enter. You will be prompted to now enter a package name. Enter "EasyClangComplete" and press Enter. After the installation finishes (you can see the output in the console area at the bottom of the screen) you can restart Sublime Text. 
+Restart Sublime Text, and press CTRL+Shift+P keys to bring up the command editor. Type "Install" and you should see an entry that says "Package Control: Install Package". Select it with the arrow keys, and press enter. You will be prompted to now enter a package name. Enter "EasyClangComplete" and press Enter. After the installation finishes (a README will pop up with some information; you can close this) you can restart Sublime Text. 
+
+Now, just go to File->Open Folder and open up the EL6483_EmbeddedSystems repository folder. You can now navigate to any sub-folder within the repository and open the project of interest. When you modify source code, now you should see suggestions from auto-completion, and based on the included headers (so you should see suggestions for the various fields in the structs, etc.) Enjoy!!
