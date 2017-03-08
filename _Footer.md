@@ -1,1 +1,1 @@
-(c) 2017, Abhimanyu Ghosh. Distribution permitted as long as a link is provided to this page.
+(c) Abhimanyu Ghosh, 2017. Distribution (in exact/modified form) permitted as long as a link is provided to this page.
