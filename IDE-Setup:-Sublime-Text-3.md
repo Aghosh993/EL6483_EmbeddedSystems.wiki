@@ -31,6 +31,7 @@ You already should have Clang installed, nothing to do!!
 Download one of the following based on your architecture:
 
 [32-bit](http://releases.llvm.org/3.9.1/LLVM-3.9.1-win32.exe)
+
 [64-bit](http://releases.llvm.org/3.9.1/LLVM-3.9.1-win64.exe)
 
 Install the downloaded package by running the installer EXE file.
