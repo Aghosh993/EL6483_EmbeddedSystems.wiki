@@ -15,5 +15,7 @@
 # Etc:
 
 [Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
+
 [RTEMS Real-time operating system](https://www.rtems.org/)
+
 [JPL Guidelines to C Code Development](http://lars-lab.jpl.nasa.gov/JPL_Coding_Standard_C.pdf)
