@@ -13,3 +13,7 @@
 [Cortex-M4 programming reference for STM32F3 and F4 processors, useful if programming in assembly](http://www.st.com/content/ccc/resource/technical/document/programming_manual/6c/3a/cb/e7/e4/ea/44/9b/DM00046982.pdf/files/DM00046982.pdf/jcr:content/translations/en.DM00046982.pdf)
 
 # Etc:
+
+[Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
+[RTEMS Real-time operating system](https://www.rtems.org/)
+[JPL Guidelines to C Code Development](http://lars-lab.jpl.nasa.gov/JPL_Coding_Standard_C.pdf)
