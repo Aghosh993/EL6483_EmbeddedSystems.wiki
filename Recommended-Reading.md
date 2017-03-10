@@ -14,6 +14,8 @@
 
 [ARM article on Assembly instructions to load constants](https://community.arm.com/processors/b/blog/posts/how-to-load-constants-in-assembly-for-arm-architecture)
 
+[PDF on GPIO initialization in ARM Assembler on STM32F4](http://www.eng.auburn.edu/~nelson/courses/elec2220/slides/ARM%20Parallel%20IO.pdf)
+
 # Etc:
 
 [Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
