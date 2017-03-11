@@ -45,3 +45,11 @@ Install the downloaded package by running the installer EXE file. Make sure to s
 Restart Sublime Text, and press CTRL+Shift+P keys to bring up the command editor. Type "Install" and you should see an entry that says "Package Control: Install Package". Select it with the arrow keys, and press enter. You will be prompted to now enter a package name. Enter "EasyClangComplete" and press Enter. After the installation finishes (a README will pop up with some information; you can close this) you can restart Sublime Text. 
 
 Now, just go to File->Open Folder and open up the EL6483_EmbeddedSystems repository folder. You can now navigate to any sub-folder within the repository and open the project of interest. When you modify source code, now you should see suggestions from auto-completion, and based on the included headers (so you should see suggestions for the various fields in the structs, etc.) Enjoy!!
+
+## Optional
+
+Now that you have Package Control installed in Sublime, here are a few other useful plug-ins that you might want to install in a similar fashion to the procedure followed when installing the Clang plug-in above:
+
+ARM Assembly (This provides source highlighting support for ARM assembly code, and auto-indentation)
+
+SublimeGDB (This allows you to experience the capabilities of GDB within Sublime, by stepping through code and setting/removing breakpoints)
