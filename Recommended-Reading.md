@@ -16,6 +16,8 @@
 
 [PDF on GPIO initialization in ARM Assembler on STM32F4](http://www.eng.auburn.edu/~nelson/courses/elec2220/slides/ARM%20Parallel%20IO.pdf)
 
+[Using PWM on the STM32 Cube HAL](https://trix.io/output-compare-on-stm32/)
+
 # Etc:
 
 [Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
