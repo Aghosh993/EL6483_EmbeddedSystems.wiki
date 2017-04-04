@@ -20,6 +20,10 @@
 
 [ST Application Note on use of the timer hardware on STM32 ARM Microcontrollers](http://www.st.com/content/ccc/resource/technical/document/application_note/54/0f/67/eb/47/34/45/40/DM00042534.pdf/files/DM00042534.pdf/jcr:content/translations/en.DM00042534.pdf)
 
+# Robot Project references:
+
+[A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
+
 # Etc:
 
 [Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
