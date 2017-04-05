@@ -1,0 +1,20 @@
+# Overview
+
+The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics projects by having a standard compact board containing the circuitry necessary for control and debug of the robot. The board contains a dual DC motor H-Bridge driver, USB-UART converter and a voltage regulator circuit to furnish 5V to the STM32 Discovery and all 5V devices. There are also 3 headers on the PCB to connect the HC-SR04 Ultrasonic Sensor module (the locations are laid out such that they point towards the front, left and right of the robot once the PCB is mounted to the robot chassis.
+
+# Board revisions
+
+There are 2 versions of the board. The initial, prototype revision looks like this:
+
+![Prototype Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_prototype.jpg)
+
+The 2nd revision looks like the following, and has "Release-0.1" on the silkscreen:
+![Release Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_render.PNG)
+
+# Connections
+
+# Schematics
+
+[The board schematics for the initial prototype version of the PCB](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/8c0e3e9b8688da73fd53606d9997edfe3697d9e8/stm32_interface_board/Schematics/stm32_interface_board.pdf)
+
+[Board schematics for the "Release-0.1" version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/8c0e3e9b8688da73fd53606d9997edfe3697d9e8/stm32_interface_board/Schematics/stm32_interface_board.pdf)
