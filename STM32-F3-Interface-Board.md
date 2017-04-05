@@ -15,11 +15,11 @@ The 2nd revision looks like the following, and has "Release-0.1" on the silkscre
 
 Below is a block diagram of the connections between the F3 Discovery Board and the peripherals on the "Prototype" version of the interface PCB:
 
-![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Prototype.jpg)
+![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Prototype.jpeg)
 
 Below is the same block diagram, but for the latest, "Release-0.1" version of the interface board:
 
-![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Release.jpg)
+![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Release.jpeg)
 
 # Schematics
 
