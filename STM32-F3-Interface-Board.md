@@ -33,4 +33,4 @@ Below is the same block diagram, but for the latest, "Release-0.1" version of th
 
 [The board schematics for the initial prototype version of the PCB](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/8c0e3e9b8688da73fd53606d9997edfe3697d9e8/stm32_interface_board/Schematics/stm32_interface_board.pdf)
 
-[Board schematics for the "Release-0.1" version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/master/stm32_interface_board/Schematics/stm32_interface_board.pdf)
+[Board schematics for the "Release-0.1" version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/38c9ae97808b7a786f76db4906acb74ddbfad95a/stm32_interface_board/Schematics/stm32_interface_board.pdf)
