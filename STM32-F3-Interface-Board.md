@@ -17,7 +17,8 @@ There are 2 versions of the board. The initial, prototype revision looks like th
 ![Prototype Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_prototype.jpg)
 
 The 2nd revision looks like the following, and has "Release-0.1" on the silkscreen: **This version has NOT been distributed yet!!**
-![Release Version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/38c9ae97808b7a786f76db4906acb74ddbfad95a/stm32_interface_board/stm32_interface_board.jpg)
+
+![Release Version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/937b5f2836a2f42791fd40a61c6bfaa0943bdde1/stm32_interface_board/stm32_interface_board.jpg)
 
 # Connections
 
