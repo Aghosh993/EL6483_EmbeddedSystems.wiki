@@ -27,7 +27,7 @@ Below is a block diagram of the connections between the F3 Discovery Board and t
 
 Below is the same block diagram, but for the latest, "Release-0.1" version of the interface board:
 
-![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Release.jpeg)
+![Release](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/38c9ae97808b7a786f76db4906acb74ddbfad95a/stm32_interface_board/stm32_interface_board.jpg)
 
 # Schematics
 
