@@ -61,6 +61,8 @@ The user must supply a PWM signal to some set of the 4 signal lines for the moto
 
 Please note that due to variations in how the motor wires are soldered, the exact directions of rotation might vary between vehicles. However, the above tables should let you understand the basic functionality of the motor drive circuit with respect to controlling it from the STM32. More information can be found at the [Motor Driver IC Datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
 
+Additional note: PD3, PD4, PD6 and PD7 all have 4.7 Kilo-ohm pull-down resistors installed, so their default undriven state is L at all times.
+
 # Schematics
 
 [The board schematics for the initial prototype version of the PCB](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/8c0e3e9b8688da73fd53606d9997edfe3697d9e8/stm32_interface_board/Schematics/stm32_interface_board.pdf)
