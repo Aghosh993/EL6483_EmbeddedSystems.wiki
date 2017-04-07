@@ -20,6 +20,10 @@
 
 [ST Application Note on use of the timer hardware on STM32 ARM Microcontrollers](http://www.st.com/content/ccc/resource/technical/document/application_note/54/0f/67/eb/47/34/45/40/DM00042534.pdf/files/DM00042534.pdf/jcr:content/translations/en.DM00042534.pdf)
 
+[Enabling Printf and other ANSI C I/O functions on Embedded Systems: Newlib](https://sourceware.org/newlib/libc.html#Syscalls)
+
+[Implementing printf on STM32 using Newlib](http://stm32discovery.nano-age.co.uk/open-source-development-with-the-stm32-discovery/getting-newlib-to-work-with-stm32-and-code-sourcery-lite-eabi)
+
 # Robot Project references:
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
