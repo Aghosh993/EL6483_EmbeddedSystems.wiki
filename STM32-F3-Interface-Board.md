@@ -6,6 +6,8 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
 - Users of the Prototype version of the interface board need to populate the SB21 and SB22 solder bridges (you need to connect the copper pads with solder) in order for PA11 and PA12 (your Trigger lines for the ultrasound sensors #1 and 2) to work!! The SB21 and SB22 solder bridge pads are on the BACK of the Discovery F3 board, between the P1 and P2 50-pin headers.
 
+- There are no encoder connections on the Prototype version of the interface board. The encoder outputs should be connected to some unused digital GPIO line on the STM32 Discovery Board. I would recommend using PA2 and PA3 for these connections, as those are being used for the encoder connectors on the Release-0.1 version of the interface board.
+
 # Installation
 
 Make sure that the STM32 F3 Discovery Board is installed in a manner that resembles the photos below:
