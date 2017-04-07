@@ -24,6 +24,8 @@
 
 [Implementing printf on STM32 using Newlib](http://stm32discovery.nano-age.co.uk/open-source-development-with-the-stm32-discovery/getting-newlib-to-work-with-stm32-and-code-sourcery-lite-eabi)
 
+[Yet another Newlib reference for porting to new hardware](http://neptune.billgatliff.com/newlib.html)
+
 # Robot Project references:
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
