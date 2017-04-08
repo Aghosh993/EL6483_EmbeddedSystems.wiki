@@ -26,6 +26,8 @@
 
 [Yet another Newlib reference for porting to new hardware](http://neptune.billgatliff.com/newlib.html)
 
+[Using the STM32 without the Cube HAL](https://feabhas.gitbooks.io/stm32f4-cmsis/content/index.html)
+
 # Robot Project references:
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
