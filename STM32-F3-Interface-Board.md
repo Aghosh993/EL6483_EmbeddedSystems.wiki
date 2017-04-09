@@ -44,11 +44,11 @@ Below is the same block diagram, but for the latest, "Release-0.1" version of th
 
 ## Ultrasound sensor locations:
 
-For the purposes of the references int he above block diagrams, note that the Ultrasound sensors are assigned to the following locations (Sensor #0 corresponds to ECHO0 and TRIG0 and so on...):
+For the purposes of the references in the above block diagrams, note that the HC-SR04 ultrasound sensors are assigned to the following locations (Sensor #0 corresponds to ECHO0 and TRIG0 and so on...):
 
-- Left: 2
-- Front: 1
-- Right: 0
+- Left: Sensor #2
+- Front: Sensor #1
+- Right: Sensor #0
 
 # Motor driver information
 
