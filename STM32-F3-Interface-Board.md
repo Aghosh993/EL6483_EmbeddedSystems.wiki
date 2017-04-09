@@ -42,6 +42,14 @@ Below is the same block diagram, but for the latest, "Release-0.1" version of th
 
 ![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/InterfaceControlDiagram_Release.jpeg)
 
+## Ultrasound sensor locations:
+
+For the purposes of the references int he above block diagrams, note that the Ultrasound sensors are assigned to the following locations (Sensor #0 corresponds to ECHO0 and TRIG0 and so on...):
+
+- Left: 2
+- Front: 1
+- Right: 0
+
 # Motor driver information
 
 The user must supply a PWM signal to some set of the 4 signal lines for the motor driver to spin the connected DC motor. The truth table for each motor is as follows (H = High, L = Low, X = Don't Care):
