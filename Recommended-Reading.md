@@ -28,6 +28,8 @@
 
 [Using the STM32 without the Cube HAL](https://feabhas.gitbooks.io/stm32f4-cmsis/content/index.html)
 
+[Debugging using GDB - The GNU Debugger](https://sourceware.org/gdb/current/onlinedocs/gdb/)
+
 # Robot Project references:
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
