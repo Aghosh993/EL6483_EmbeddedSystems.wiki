@@ -16,6 +16,12 @@ Make sure that the STM32 F3 Discovery Board is installed in a manner that resemb
 
 ![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/prototype_stm32_installation_2.jpg)
 
+## Caution
+
+When installing, make sure you apply downward force **evenly** on both sides of the DIscovery PCB to press it down into the interface board's headers! You will need a substantial amount of force to install the PCB so please be careful!
+
+Also, when removing the Discovery board from the interface board, please do it gradually by applying force to either side of the board to pull it up and out. It is recommended not to install/remove the Discovery board too many times.. ideally, one of the group member's F3 Discovery boards can remain connected to the interface board for the length of your work on the robot.
+
 # Board revisions
 
 There are 2 versions of the board. The initial, prototype revision looks like this:
