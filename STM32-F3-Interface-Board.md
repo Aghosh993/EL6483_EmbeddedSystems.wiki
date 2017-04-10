@@ -8,6 +8,49 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
 - There are no encoder connections on the Prototype version of the interface board. The encoder outputs should be connected to some unused digital GPIO line on the STM32 Discovery Board. I would recommend using PA2 and PA3 for these connections, as those are being used for the encoder connectors on the Release-0.1 version of the interface board.
 
+- On the "Prototype" (i.e. the first) version of the interface board, some of the lines used for the HC-SR04 ulrasonic distance sensors are also SWD lines used by the ST-Link. If you use these lines (specifically, PA13 which is SWDIO), you will encounter issues flashing code to the STM32 using the ST-Link. To work around this, you need to do the following in Linux or Mac OS X:
+
+    - First, hold the black RESET button on the Discovery board.
+    - Then, type "make load"
+    - At first, the following will appear:
+
+    ```bash
+    Open On-Chip Debugger 0.10.0
+    Licensed under GNU GPL v2
+    For bug reports, read
+	    http://openocd.org/doc/doxygen/bugs.html
+    WARNING: target/stm32f3x_stlink.cfg is deprecated, please switch to target/stm32f3x.cfg
+    Info : auto-selecting first available session transport "hla_swd". To override use 'transport select      <transport>'.
+    adapter speed: 1000 kHz
+    adapter_nsrst_delay: 100
+    Info : The selected transport took over low-level target control. The results might differ compared to plain     JTAG/SWD
+    none separate
+    srst_only separate srst_nogate srst_open_drain connect_deassert_srst
+    Info : Unable to match requested speed 1000 kHz, using 950 kHz
+    Info : Unable to match requested speed 1000 kHz, using 950 kHz
+    Info : clock speed 950 kHz
+    Info : STLINK v2 JTAG v16 API v2 SWIM v0 VID 0x0483 PID 0x3748
+    Info : using stlink api v2
+    Info : Target voltage: 2.891873
+    Info : stm32f3x.cpu: hardware has 6 breakpoints, 4 watchpoints
+    ```
+
+    - As soon as the following output starts to appear (after roughly a 1-2 second pause):
+
+    ```bash
+    Info : accepting 'gdb' connection on tcp/3333
+    Info : device id = 0x10036422
+    Warn : STM32 flash size failed, probe inaccurate - assuming 256k flash
+    Info : flash size = 256kbytes
+    undefined debug reason 7 - target needs reset
+    0x00000000 in ?? ()
+    adapter speed: 1000 kHz
+    adapter speed: 1000 kHz
+    ```
+    RELEASE the Reset button **immediately**
+
+    On Windows, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
+
 # Installation
 
 Make sure that the STM32 F3 Discovery Board is installed in a manner that resembles the photos below:
