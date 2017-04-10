@@ -9,14 +9,18 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 - There are no encoder connections on the Prototype version of the interface board. The encoder outputs should be connected to some unused digital GPIO line on the STM32 Discovery Board. I would recommend using PA2 and PA3 for these connections, as those are being used for the encoder connectors on the Release-0.1 version of the interface board.
 
 - On the "Prototype" (i.e. the first) version of the interface board, some of the lines used for the HC-SR04 ulrasonic distance sensors are also SWD lines used by the ST-Link. If you use these lines (specifically, PA13 which is SWDIO), you will encounter issues flashing code to the STM32 using the ST-Link. To work around this in **Linux** or **Mac OS X**, you need to update the "stm32f3discovery.cfg" file in your project directory. Open it, and find the line that says:
-
+    
+    ```bash
     reset_config srst_only srst_nogate
+    ```
 
-Update this to:
+    Update this to:
 
+    ```bash
     reset_config srst_only srst_nogate connect_assert_srst
+    ```
 
-    On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
+On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
 
 # Installation
 
