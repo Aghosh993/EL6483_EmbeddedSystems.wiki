@@ -25,7 +25,7 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
     reset_config srst_only srst_nogate connect_assert_srst
     ```
 
-On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
+    On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
 
 # Installation
 
