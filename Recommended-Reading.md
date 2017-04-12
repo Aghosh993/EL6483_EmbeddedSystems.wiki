@@ -34,6 +34,8 @@
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
 
+[HC-SR04 User Manual](https://docs.google.com/document/d/1Y-yZnNhMYy7rwhAgyL_pfa39RsB-x2qR4vP8saG73rE/edit)
+
 # Fun stuff...
 
 [Overview of the Apollo Guidance system](https://www.youtube.com/watch?v=IvpfCZECe70)
