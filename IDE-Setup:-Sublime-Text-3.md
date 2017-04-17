@@ -46,7 +46,13 @@ Restart Sublime Text, and press CTRL+Shift+P keys to bring up the command editor
 
 Now, just go to File->Open Folder and open up the EL6483_EmbeddedSystems repository folder. You can now navigate to any sub-folder within the repository and open the project of interest. When you modify source code, now you should see suggestions from auto-completion, and based on the included headers (so you should see suggestions for the various fields in the structs, etc.) Enjoy!!
 
-## Optional
+## Optional: Serial Monitor
+
+It is quite useful to be able to have a serial port open while debugging on the STM32 (especially if using something an [interface board](https://github.com/Aghosh993/EL6483_EmbeddedSystems/wiki/STM32-F3-Interface-Board). [This](https://github.com/ThomasGerstenberg/serial_monitor) most excellent plugin is therefore highly recommended, as it lets the user directly open and read/write from/to serial ports from within Sublime Text 3. This does rely on the Pyserial library, so [Python](http://www.python.org) and the [Pyserial](https://pypi.python.org/pypi/pyserial) are required. A short tutorial on Pyserial installation can be found [here](https://learn.adafruit.com/arduino-lesson-17-email-sending-movement-detector/installing-python-and-pyserial) and [here](https://pythonhosted.org/pyserial/pyserial.html).
+
+After installation, simply restart Sublime Text 3, press Control-Shift-P and type "Serial". A list of self-explanatory options should appear, starting with "Serial Monitor". Just select "Serial Monitor: Connect" and go through the steps that follow to select COM port and baud rate. A new tab will open in Sublime and it will show the serial data stream. If you press Control-Shift-P again and search for "write" you should get a "Serial Monitor: Write Line" option that will let you send characters to the STM32. For more options and documentation, visit the Serial plug-in Github page noted at the beginning of the last paragraph (i.e. [here](https://github.com/ThomasGerstenberg/serial_monitor) Enjoy!!
+
+## Optional: etc items
 
 Now that you have Package Control installed in Sublime, here are a few other useful plug-ins that you might want to install in a similar fashion to the procedure followed when installing the Clang plug-in above:
 
