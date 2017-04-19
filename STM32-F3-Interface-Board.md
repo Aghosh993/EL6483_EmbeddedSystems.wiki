@@ -27,6 +27,8 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
     On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
 
+- On the Prototype version of the interface board, when loading firmware onto the board via the ST-Link, the process may fail if the **left-hand** ultrasonic sensor is installed in the interface board. To work around this, remove the sensor from the connector on the board and then try again. Once the load process is complete, re-install the sensor in the connector on the interface board and restart the STM32 to run the new program.
+
 # Installation
 
 Make sure that the STM32 F3 Discovery Board is installed in a manner that resembles the photos below:
