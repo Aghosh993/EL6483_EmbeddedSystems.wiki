@@ -2,6 +2,8 @@
 
 # Online references:
 
+## STM32-specific
+
 [STM32F3 Discovery User Manual](http://www.st.com/content/ccc/resource/technical/document/user_manual/8a/56/97/63/8d/56/41/73/DM00063382.pdf/files/DM00063382.pdf/jcr:content/translations/en.DM00063382.pdf)
 
 [STM32F4 Discovery User Manual](http://www.st.com/content/ccc/resource/technical/document/user_manual/70/fe/4a/3f/e7/e1/4f/7d/DM00039084.pdf/files/DM00039084.pdf/jcr:content/translations/en.DM00039084.pdf)
@@ -12,23 +14,27 @@
 
 [Cortex-M4 programming reference for STM32F3 and F4 processors, useful if programming in assembly](http://www.st.com/content/ccc/resource/technical/document/programming_manual/6c/3a/cb/e7/e4/ea/44/9b/DM00046982.pdf/files/DM00046982.pdf/jcr:content/translations/en.DM00046982.pdf)
 
-[ARM article on Assembly instructions to load constants](https://community.arm.com/processors/b/blog/posts/how-to-load-constants-in-assembly-for-arm-architecture)
-
-[PDF on GPIO initialization in ARM Assembler on STM32F4](http://www.eng.auburn.edu/~nelson/courses/elec2220/slides/ARM%20Parallel%20IO.pdf)
+[Using the STM32 without the Cube HAL](https://feabhas.gitbooks.io/stm32f4-cmsis/content/index.html)
 
 [Using PWM on the STM32 Cube HAL](https://trix.io/output-compare-on-stm32/)
 
-[ST Application Note on use of the timer hardware on STM32 ARM Microcontrollers](http://www.st.com/content/ccc/resource/technical/document/application_note/54/0f/67/eb/47/34/45/40/DM00042534.pdf/files/DM00042534.pdf/jcr:content/translations/en.DM00042534.pdf)
+[PDF on GPIO initialization in ARM Assembler on STM32F4](http://www.eng.auburn.edu/~nelson/courses/elec2220/slides/ARM%20Parallel%20IO.pdf)
 
-[Enabling Printf and other ANSI C I/O functions on Embedded Systems: Newlib](https://sourceware.org/newlib/libc.html#Syscalls)
+[ST Application Note on use of the timer hardware on STM32 ARM Microcontrollers](http://www.st.com/content/ccc/resource/technical/document/application_note/54/0f/67/eb/47/34/45/40/DM00042534.pdf/files/DM00042534.pdf/jcr:content/translations/en.DM00042534.pdf)
 
 [Implementing printf on STM32 using Newlib](http://stm32discovery.nano-age.co.uk/open-source-development-with-the-stm32-discovery/getting-newlib-to-work-with-stm32-and-code-sourcery-lite-eabi)
 
+## Embedded Core Concepts
+
+[ARM article on Assembly instructions to load constants](https://community.arm.com/processors/b/blog/posts/how-to-load-constants-in-assembly-for-arm-architecture)
+
+[Enabling Printf and other ANSI C I/O functions on Embedded Systems: Newlib](https://sourceware.org/newlib/libc.html#Syscalls)
+
 [Yet another Newlib reference for porting to new hardware](http://neptune.billgatliff.com/newlib.html)
 
-[Using the STM32 without the Cube HAL](https://feabhas.gitbooks.io/stm32f4-cmsis/content/index.html)
-
 [Debugging using GDB - The GNU Debugger](https://sourceware.org/gdb/current/onlinedocs/gdb/)
+
+[Overview of Unix-like system development on ARM Cortex-M MCUs](https://github.com/gsmcmullin/embedded-demo/raw/master/slides.pdf)
 
 # Robot Project references:
 
