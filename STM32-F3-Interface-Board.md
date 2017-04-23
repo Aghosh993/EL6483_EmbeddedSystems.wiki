@@ -39,7 +39,7 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
 ![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend.jpg)
 
-![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend.jpg)
+![Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend2.jpg)
 
 # Installation
 
