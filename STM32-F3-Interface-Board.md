@@ -55,13 +55,11 @@ Make sure that the STM32 F3 Discovery Board is installed in a manner that resemb
 
 ![Release01](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed_iso.jpg)
 
-![Release01]
-(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed_iso2.jpg)
+![Release01](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed_iso2.jpg)
 
 With the Ultrasound sensor modules installed, the boards should look like this:
 
-![Ultrasound_Release]
-(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed.jpg)
+![Ultrasound_Release](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed.jpg)
 
 ## Caution
 
