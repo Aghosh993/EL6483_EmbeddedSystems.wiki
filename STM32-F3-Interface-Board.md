@@ -9,11 +9,13 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
 # Known issues
 
-- Users of the Prototype version of the interface board need to populate the SB21 and SB22 solder bridges (you need to connect the copper pads with solder) in order for PA11 and PA12 (your Trigger lines for the ultrasound sensors #1 and 2) to work!! The SB21 and SB22 solder bridge pads are on the BACK of the Discovery F3 board, between the P1 and P2 50-pin headers.
+## Prototype PCB
 
-- There are no encoder connections on the Prototype version of the interface board. The encoder outputs should be connected to some unused digital GPIO line on the STM32 Discovery Board. I would recommend using PA2 and PA3 for these connections, as those are being used for the encoder connectors on the Release-0.1 version of the interface board.
+- Users need to populate the SB21 and SB22 solder bridges (you need to connect the copper pads with solder) in order for PA11 and PA12 (your Trigger lines for the ultrasound sensors #1 and 2) to work!! The SB21 and SB22 solder bridge pads are on the BACK of the Discovery F3 board, between the P1 and P2 50-pin headers.
 
-- On the "Prototype" (i.e. the first) version of the interface board, some of the lines used for the HC-SR04 ulrasonic distance sensors are also SWD lines used by the ST-Link. If you use these lines (specifically, PA13 which is SWDIO), you will encounter issues flashing code to the STM32 using the ST-Link. To work around this in **Linux** or **Mac OS X**, you need to update the "stm32f3discovery.cfg" file in your project directory. Open it, and find the line that says:
+- There are no encoder connections on the interface board. The encoder outputs should be connected to some unused digital GPIO line on the STM32 Discovery Board. I would recommend using PA2 and PA3 for these connections, as those are being used for the encoder connectors on the Release-0.1 version of the interface board.
+
+- Some of the lines used for the HC-SR04 ulrasonic distance sensors are also SWD lines used by the ST-Link. If you use these lines (specifically, PA13 which is SWDIO), you will encounter issues flashing code to the STM32 using the ST-Link. To work around this in **Linux** or **Mac OS X**, you need to update the "stm32f3discovery.cfg" file in your project directory. Open it, and find the line that says:
     
     ```bash
     reset_config srst_only srst_nogate
@@ -27,15 +29,41 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
     On **Windows**, when using the ST-Link Utlility, the above issue can be fixed by going to the Target->Settings menu after connecting to the ST-Link, and clicking the "Mode" drop-down menu. Then, select the "Connect Under Reset" option and exit by clicking "OK". 
 
-- On the Prototype version of the interface board, when loading firmware onto the board via the ST-Link, the process may fail if the **left-hand** ultrasonic sensor is installed in the interface board. To work around this, remove the sensor from the connector on the board and then try again. Once the load process is complete, re-install the sensor in the connector on the interface board and restart the STM32 to run the new program.
+- When loading firmware onto the board via the ST-Link, the process may fail if the **left-hand** ultrasonic sensor is installed in the interface board. To work around this, remove the sensor from the connector on the board and then try again. Once the load process is complete, re-install the sensor in the connector on the interface board and restart the STM32 to run the new program.
+
+## Release-0.1 PCB
+
+- When installing the STM32 F3 Discovery onto the interface board, the large capacitor may slightly interfere with the downward movement of the Discovery board. If so, just nudge the capacitor outward slightly to allow for complete seating of the Discovery board
+
+- Also, when installing the Discovery board, the JP2 jumper which sticks out downward from the board might interfere with the left-hand motor connector. This is a very slight interference that can be fixed by slightly bending the jumper outward so it clears the connector correctly. A photo of the issue is shown below:
+
+![JumperClearance]
+(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend.jpg
+
+![JumperClearance]
+(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend2.jpg)
 
 # Installation
 
 Make sure that the STM32 F3 Discovery Board is installed in a manner that resembles the photos below:
 
+## Prototype
+
 ![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/prototype_stm32_installation.jpg)
 
 ![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/prototype_stm32_installation_2.jpg)
+
+## Release-0.1
+
+![Release01](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed_iso.jpg)
+
+![Release01]
+(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed_iso2.jpg)
+
+With the Ultrasound sensor modules installed, the boards should look like this:
+
+![Ultrasound_Release]
+(https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_installed.jpg)
 
 ## Caution
 
@@ -51,7 +79,7 @@ There are 2 versions of the board. The initial, prototype revision looks like th
 
 The 2nd revision looks like the following, and has "Release-0.1" on the silkscreen: **This version has NOT been distributed yet!!**
 
-![Release Version](https://github.com/Aghosh993/EE_HWDEV_KiCAD/blob/937b5f2836a2f42791fd40a61c6bfaa0943bdde1/stm32_interface_board/stm32_interface_board.jpg)
+![Release Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_top.jpg)
 
 # Connections
 
