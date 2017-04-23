@@ -73,7 +73,7 @@ There are 2 versions of the board. The initial, prototype revision looks like th
 
 ![Prototype Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_prototype.jpg)
 
-The 2nd revision looks like the following, and has "Release-0.1" on the silkscreen: **This version has NOT been distributed yet!!**
+The 2nd revision looks like the following, and has "Release-0.1" on the silkscreen. It is in the process of being distributed now.
 
 ![Release Version](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_top.jpg)
 
