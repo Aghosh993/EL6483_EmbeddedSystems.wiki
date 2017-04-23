@@ -37,11 +37,12 @@ The STM32 F3 Interface Board is a PCB designed to help groups doing the robotics
 
 - Also, when installing the Discovery board, the JP2 jumper which sticks out downward from the board might interfere with the left-hand motor connector. This is a very slight interference that can be fixed by slightly bending the jumper outward so it clears the connector correctly. A photo of the issue is shown below:
 
+![Prototype](https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/prototype_stm32_installation.jpg)
 
-![JumperClearance]
+![Jumperclearance]
 (https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend.jpg)
 
-![JumperClearance]
+![Jumperclearance]
 (https://github.com/Aghosh993/EL6483_EmbeddedSystems/blob/master/doc_photos/pcb_release_jumperbend2.jpg)
 
 # Installation
