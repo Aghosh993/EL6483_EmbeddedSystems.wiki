@@ -36,6 +36,8 @@
 
 [Overview of Unix-like system development on ARM Cortex-M MCUs](https://github.com/gsmcmullin/embedded-demo/raw/master/slides.pdf)
 
+[Unit testing and test-driven development in C and Embedded](https://dmitryfrank.com/articles/unit_testing_embedded_c_applications)
+
 # Robot Project references:
 
 [A3909 dual H-bridge motor driver IC datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A3909-Datasheet.ashx?la=en)
